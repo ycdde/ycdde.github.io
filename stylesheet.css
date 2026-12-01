@@ -122,7 +122,8 @@ p { margin: 14px 0; }
 .pub-image img { display: block; width: 100%; height: auto; }
 .pub-text { width: 75%; }
 tr.highlight { background-color: #ffffd0; }
-.award { color: red; }
+.award { color: #d40000; }
+.sep { color: #555; }
 .footer td { padding: 0 !important; }
 .footer p { text-align: right; font-size: small; }
 
