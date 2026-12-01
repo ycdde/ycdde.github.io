@@ -7,14 +7,16 @@
   <meta name="description" content="Zhen Xu is a Ph.D. student at LAMDA, Nanjing University, researching computer vision, machine learning, robotics, and autonomous driving.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-  <link rel="stylesheet" href="stylesheet.css?v=290de6bc65">
+  <link rel="stylesheet" href="stylesheet.css?v=barron1">
 </head>
 <body>
-  <main class="page">
-    <header class="profile">
-      <div class="profile-intro">
-        <h1>Zhen Xu</h1>
-        <div class="biography">
+  <table class="page"><tbody><tr><td>
+
+    <!-- Profile -->
+    <table class="layout"><tbody>
+      <tr>
+        <td class="profile-text">
+          <p class="name">Zhen Xu</p>
           <p>
             I am a first-year Ph.D. student at the <a href="https://www.lamda.nju.edu.cn/">LAMDA</a> Lab,
             <a href="https://www.nju.edu.cn/en/">Nanjing University</a>, under the supervision of
@@ -25,88 +27,107 @@
             <a href="https://www.osu.edu/">The Ohio State University</a>, where I worked with
             Prof. <a href="https://sites.google.com/view/wei-lun-harry-chao">Wei-Lun (Harry) Chao</a>.
           </p>
-        </div>
-        <nav class="profile-links" aria-label="Profile links">
-          <a href="mailto:xuzhenid@gmail.com">Email</a><span aria-hidden="true">/</span>
-          <a href="https://scholar.google.com/citations?user=i3ssq3gAAAAJ&amp;hl=en">Google Scholar</a><span aria-hidden="true">/</span>
-          <a href="https://github.com/ycdde">Github</a><span aria-hidden="true">/</span>
-          <a href="https://www.linkedin.com/in/zhen-xu-12b816302">Linkedin</a>
-        </nav>
-      </div>
-      <a class="profile-photo" href="images/wangzai.jpg">
-        <img src="images/wangzai.jpg" alt="Zhen Xu's profile image">
-      </a>
-    </header>
-
-    <section aria-labelledby="research-heading">
-      <h2 id="research-heading">Research Highlights</h2>
-      <p>I'm interested in computer vision, machine learning and their applications in robotics and autonomous driving.</p>
-    </section>
-
-    <section aria-labelledby="news-heading">
-      <h2 id="news-heading">News</h2>
-      <ul class="news">
-        <li>2026/11 &mdash; <a href="https://arxiv.org/abs/2611.30889">TabAct</a> is now available on arXiv.</li>
-        <li>2026/06 &mdash; <a href="https://jinsuyoo.info/civet/">CIVET</a> accepted to ECCV 2026.</li>
-        <li>2026/06 &mdash; <a href="https://jinsuyoo.info/civet/">CIVET</a> received the <strong class="award">Best Poster Award</strong> at DriveX @ CVPR 2026.</li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="publications-heading">
-      <h2 id="publications-heading">Selected Publications</h2>
-      <h3>Robot Learning</h3>
-      <article class="publication">
-        <a class="publication-image" href="https://arxiv.org/html/2611.30889v1#S1.F3" title="Figure 3 from Xu et al. (CC BY 4.0)">
-          <img src="images/tabact.png" alt="TabAct pipeline for predicting robot actions from demonstrations with a frozen tabular foundation model" width="826" height="369" loading="lazy">
-        </a>
-        <div class="publication-details">
-          <h4 class="paper-title"><a href="https://arxiv.org/abs/2611.30889">Tabular Foundation Models Are Surprisingly Effective In-Context Robot Learners</a></h4>
-          <p class="authors">
-            <a href="https://ycdde.github.io/"><strong>Zhen Xu</strong></a>,
-            <a href="https://www.lamda.nju.edu.cn/caihr/">Hao-Run Cai</a>,
-            <a href="https://www.lamda.nju.edu.cn/lihz/">Heng-Zhuang Li</a>,
-            <a href="https://www.lamda.nju.edu.cn/liusy/">Si-Yang Liu</a>,
-            <a href="https://www.lamda.nju.edu.cn/jiangjp/">Jun-Peng Jiang</a>,
-            <a href="https://www.lamda.nju.edu.cn/yehj/">Han-Jia Ye</a>
+          <p class="links">
+            <a href="mailto:xuzhenid@gmail.com">Email</a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com/citations?user=i3ssq3gAAAAJ&amp;hl=en">Scholar</a> &nbsp;/&nbsp;
+            <a href="https://github.com/ycdde">Github</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/zhen-xu-12b816302">LinkedIn</a>
           </p>
-          <p class="publication-venue"><span class="venue"><em>arXiv preprint, 2026</em></span></p>
-          <div class="paper-links">
-            <a href="https://arxiv.org/abs/2611.30889">[arXiv]</a>
-          </div>
-          <p class="paper-description">We introduce TabAct, a framework that conditions frozen tabular foundation models on demonstrations to predict robot actions from current observations.</p>
-        </div>
-      </article>
-      <h3>Perception for Autonomous Driving</h3>
-      <article class="publication">
-        <a class="publication-image" href="https://jinsuyoo.info/civet/">
-          <img src="images/V2X.png" alt="Overview of CIVET: infrastructure-assisted, label-free 3D perception" loading="lazy">
-        </a>
-        <div class="publication-details">
-          <h4 class="paper-title"><a href="https://github.com/ycdde/CIVET">When the City Teaches the Car: Label-Free 3D Perception from Infrastructure</a></h4>
-          <p class="authors">
-            <strong>Zhen Xu*</strong>,
-            <a href="https://jinsuyoo.info/">Jinsu Yoo*</a>,
-            <a href="https://cristianbautista123.github.io/">Cristian Bautista*</a>,
-            <a href="https://tzmhuang.github.io/">Zanming Huang</a>,
-            <a href="https://tydpan.github.io/">Tai-Yu Pan</a>,
-            <a href="https://zhenzhel.github.io/">Zhenzhen Liu</a>,
-            <a href="https://www.cs.cornell.edu/~katieluo/">Katie Z Luo</a>,
-            <a href="https://campbell.mae.cornell.edu/">Mark Campbell</a>,
-            <a href="https://www.cs.cornell.edu/~bharathh/">Bharath Hariharan</a>,
-            <a href="https://sites.google.com/view/wei-lun-harry-chao/home">Wei-Lun Chao</a>
+        </td>
+        <td class="profile-photo">
+          <a href="images/wangzai.jpg"><img src="images/wangzai.jpg" alt="Zhen Xu's profile image"></a>
+        </td>
+      </tr>
+    </tbody></table>
+
+    <!-- Research intro + news -->
+    <table class="layout"><tbody>
+      <tr>
+        <td>
+          <h2>Research</h2>
+          <p>
+            I'm interested in computer vision, machine learning and their applications in robotics and autonomous driving.
+            Representative papers are <span style="background-color:#ffffd0">highlighted</span>.
           </p>
-          <p class="publication-venue"><span class="venue"><em>European Conference on Computer Vision (<strong>ECCV</strong>), 2026</em></span>. * indicates equal contribution.</p>
-          <p class="award">DriveX @ CVPR 2026 &mdash; Best Poster Award 🏆</p>
-          <div class="paper-links">
-            <a href="https://arxiv.org/abs/2603.16742">[arXiv]</a>
-            <a href="https://jinsuyoo.info/civet/">[Project Site]</a>
-            <a href="https://github.com/ycdde/CIVET">[Code]</a>
-          </div>
-          <p class="paper-description">In this paper, we present CIVET, a novel framework that leverages infrastructure-mounted LiDAR to enable label-free 3D perception for autonomous vehicles.</p>
-        </div>
-      </article>
-    </section>
-    <footer>Layout inspired by <a href="https://zi-ang-cao.github.io/">Zi-ang Cao</a> and <a href="https://github.com/jonbarron/website">Jon Barron</a>.</footer>
-  </main>
+          <h2>News</h2>
+          <ul class="news">
+            <li>2026/11 &mdash; <a href="https://arxiv.org/abs/2611.30889">TabAct</a> is now available on arXiv.</li>
+            <li>2026/06 &mdash; <a href="https://jinsuyoo.info/civet/">CIVET</a> accepted to ECCV 2026.</li>
+            <li>2026/06 &mdash; <a href="https://jinsuyoo.info/civet/">CIVET</a> received the <strong class="award">Best Poster Award</strong> at DriveX @ CVPR 2026.</li>
+          </ul>
+        </td>
+      </tr>
+    </tbody></table>
+
+    <!-- Publications -->
+    <table class="layout"><tbody>
+      <tr>
+        <td class="pub-image">
+          <a href="https://arxiv.org/html/2611.30889v1#S1.F3" title="Figure 3 from Xu et al. (CC BY 4.0)">
+            <img src="images/tabact.png" alt="TabAct pipeline for predicting robot actions from demonstrations with a frozen tabular foundation model" width="826" height="369" loading="lazy">
+          </a>
+        </td>
+        <td class="pub-text">
+          <a href="https://arxiv.org/abs/2611.30889"><span class="papertitle">Tabular Foundation Models Are Surprisingly Effective In-Context Robot Learners</span></a>
+          <br>
+          <strong>Zhen Xu</strong>,
+          <a href="https://www.lamda.nju.edu.cn/caihr/">Hao-Run Cai</a>,
+          <a href="https://www.lamda.nju.edu.cn/lihz/">Heng-Zhuang Li</a>,
+          <a href="https://www.lamda.nju.edu.cn/liusy/">Si-Yang Liu</a>,
+          <a href="https://www.lamda.nju.edu.cn/jiangjp/">Jun-Peng Jiang</a>,
+          <a href="https://www.lamda.nju.edu.cn/yehj/">Han-Jia Ye</a>
+          <br>
+          <em>arXiv</em>, 2026
+          <br>
+          <a href="https://arxiv.org/abs/2611.30889">arXiv</a>
+          <p>We introduce TabAct, a framework that conditions frozen tabular foundation models on demonstrations to predict robot actions from current observations.</p>
+        </td>
+      </tr>
+      <tr class="highlight">
+        <td class="pub-image">
+          <a href="https://jinsuyoo.info/civet/">
+            <img src="images/V2X.png" alt="Overview of CIVET: infrastructure-assisted, label-free 3D perception" loading="lazy">
+          </a>
+        </td>
+        <td class="pub-text">
+          <a href="https://jinsuyoo.info/civet/"><span class="papertitle">When the City Teaches the Car: Label-Free 3D Perception from Infrastructure</span></a>
+          <br>
+          <strong>Zhen Xu*</strong>,
+          <a href="https://jinsuyoo.info/">Jinsu Yoo*</a>,
+          <a href="https://cristianbautista123.github.io/">Cristian Bautista*</a>,
+          <a href="https://tzmhuang.github.io/">Zanming Huang</a>,
+          <a href="https://tydpan.github.io/">Tai-Yu Pan</a>,
+          <a href="https://zhenzhel.github.io/">Zhenzhen Liu</a>,
+          <a href="https://www.cs.cornell.edu/~katieluo/">Katie Z Luo</a>,
+          <a href="https://campbell.mae.cornell.edu/">Mark Campbell</a>,
+          <a href="https://www.cs.cornell.edu/~bharathh/">Bharath Hariharan</a>,
+          <a href="https://sites.google.com/view/wei-lun-harry-chao/home">Wei-Lun Chao</a>
+          <br>
+          <em>ECCV</em>, 2026 &nbsp;<strong class="award">(Best Poster Award, DriveX @ CVPR 2026)</strong>
+          <br>
+          <a href="https://jinsuyoo.info/civet/">project page</a>
+          /
+          <a href="https://arxiv.org/abs/2603.16742">arXiv</a>
+          /
+          <a href="https://github.com/ycdde/CIVET">code</a>
+          <p>CIVET leverages infrastructure-mounted LiDAR to enable label-free 3D perception for autonomous vehicles. * indicates equal contribution.</p>
+        </td>
+      </tr>
+    </tbody></table>
+
+    <!-- Footer -->
+    <table class="layout footer"><tbody>
+      <tr>
+        <td>
+          <p>
+            Design and source code from <a href="https://github.com/jonbarron/website">Jon Barron's website</a>.
+            <br>
+            Last updated: Dec 2026.
+          </p>
+        </td>
+      </tr>
+    </tbody></table>
+
+  </td></tr></tbody></table>
 </body>
 </html>
