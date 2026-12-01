@@ -7,121 +7,110 @@
   <meta name="description" content="Zhen Xu is a Ph.D. student at LAMDA, Nanjing University, researching computer vision, machine learning, robotics, and autonomous driving.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-  <link rel="stylesheet" href="stylesheet.css?v=barron1">
+  <link rel="stylesheet" href="stylesheet.css?v=barron2">
 </head>
 <body>
-  <table class="page"><tbody><tr><td>
+  <main class="page">
 
-    <!-- Profile -->
-    <table class="layout"><tbody>
-      <tr>
-        <td class="profile-text">
-          <p class="name">Zhen Xu</p>
-          <p>
-            I am a first-year Ph.D. student at the <a href="https://www.lamda.nju.edu.cn/">LAMDA</a> Lab,
-            <a href="https://www.nju.edu.cn/en/">Nanjing University</a>, under the supervision of
-            Prof. <a href="https://www.lamda.nju.edu.cn/yehj/">Han-Jia Ye</a>.
-          </p>
-          <p>
-            Prior to that, I earned my master's degree in Electrical and Computer Engineering from
-            <a href="https://www.osu.edu/">The Ohio State University</a>, where I worked with
-            Prof. <a href="https://sites.google.com/view/wei-lun-harry-chao">Wei-Lun (Harry) Chao</a>.
-          </p>
-          <p class="links">
-            <a href="mailto:xuzhenid@gmail.com">Email</a> &nbsp;<span class="sep">/</span>&nbsp;
-            <a href="https://scholar.google.com/citations?user=i3ssq3gAAAAJ&amp;hl=en">Scholar</a> &nbsp;<span class="sep">/</span>&nbsp;
-            <a href="https://github.com/ycdde">Github</a> &nbsp;<span class="sep">/</span>&nbsp;
-            <a href="https://www.linkedin.com/in/zhen-xu-12b816302">LinkedIn</a>
-          </p>
-        </td>
-        <td class="profile-photo">
-          <a href="images/wangzai.jpg"><img src="images/wangzai.jpg" alt="Zhen Xu's profile image"></a>
-        </td>
-      </tr>
-    </tbody></table>
+    <div class="bio">
+      <div class="bio-text">
+        <h1 class="name">Zhen Xu</h1>
+        <p>
+          I am a first-year Ph.D. student at the <a href="https://www.lamda.nju.edu.cn/">LAMDA</a> Lab,
+          <a href="https://www.nju.edu.cn/en/">Nanjing University</a>, under the supervision of
+          Prof. <a href="https://www.lamda.nju.edu.cn/yehj/">Han-Jia Ye</a>.
+        </p>
+        <p>
+          Prior to that, I earned my master's degree in Electrical and Computer Engineering from
+          <a href="https://www.osu.edu/">The Ohio State University</a>, where I worked with
+          Prof. <a href="https://sites.google.com/view/wei-lun-harry-chao">Wei-Lun (Harry) Chao</a>.
+        </p>
+        <p class="bio-links">
+          <a href="mailto:xuzhenid@gmail.com">Email</a> &nbsp;/&nbsp;
+          <a href="https://scholar.google.com/citations?user=i3ssq3gAAAAJ&amp;hl=en">Scholar</a> &nbsp;/&nbsp;
+          <a href="https://github.com/ycdde">Github</a> &nbsp;/&nbsp;
+          <a href="https://www.linkedin.com/in/zhen-xu-12b816302">LinkedIn</a>
+        </p>
+      </div>
+      <div class="bio-photo">
+        <a href="images/wangzai.jpg"><img src="images/wangzai.jpg" alt="Zhen Xu's profile image"></a>
+      </div>
+    </div>
 
-    <!-- Research intro -->
-    <table class="layout"><tbody>
-      <tr>
-        <td>
-          <h2>Research</h2>
-          <p>
-            I'm interested in computer vision, machine learning and their applications in robotics and autonomous driving.
-            Representative papers are <span style="background-color:#ffffd0">highlighted</span>.
-          </p>
-        </td>
-      </tr>
-    </tbody></table>
+    <div class="section-header">
+      <h2>Research</h2>
+      <p>
+        I'm interested in computer vision, machine learning and their applications in robotics and autonomous driving.
+        Representative papers are <span class="highlight">highlighted</span>.
+      </p>
+    </div>
 
-    <!-- Publications -->
-    <table class="layout"><tbody>
-      <tr>
-        <td class="pub-image">
-          <a href="https://arxiv.org/html/2611.30889v1#S1.F3" title="Figure 3 from Xu et al. (CC BY 4.0)">
-            <img src="images/tabact.png" alt="TabAct pipeline for predicting robot actions from demonstrations with a frozen tabular foundation model" width="826" height="369" loading="lazy">
+    <div class="papers">
+
+      <div class="paper">
+        <div class="paper-media">
+          <a href="https://arxiv.org/html/2611.30889v1#S0.F2" title="Adapted from Figure 2 of Xu et al. (CC BY 4.0)">
+            <img src="images/tabact_square.jpg" alt="A robot arm opening the middle drawer in a LIBERO-Goal rollout, with its end-effector path drawn in orange" width="400" height="400" loading="lazy">
           </a>
-        </td>
-        <td class="pub-text">
+        </div>
+        <div class="paper-info">
           <a href="https://arxiv.org/abs/2611.30889"><span class="papertitle">Tabular Foundation Models Are Surprisingly Effective In-Context Robot Learners</span></a>
-          <br>
-          <strong>Zhen Xu</strong>,
-          <a href="https://www.lamda.nju.edu.cn/caihr/">Hao-Run Cai</a>,
-          <a href="https://www.lamda.nju.edu.cn/lihz/">Heng-Zhuang Li</a>,
-          <a href="https://www.lamda.nju.edu.cn/liusy/">Si-Yang Liu</a>,
-          <a href="https://www.lamda.nju.edu.cn/jiangjp/">Jun-Peng Jiang</a>,
-          <a href="https://www.lamda.nju.edu.cn/yehj/">Han-Jia Ye</a>
-          <br>
-          <em>arXiv</em>, 2026
-          <br>
-          <a href="https://arxiv.org/abs/2611.30889">arXiv</a>
-          <p>We introduce TabAct, a framework that conditions frozen tabular foundation models on demonstrations to predict robot actions from current observations.</p>
-        </td>
-      </tr>
-      <tr class="highlight">
-        <td class="pub-image">
+          <div class="paper-authors">
+            <strong>Zhen Xu</strong>,
+            <a href="https://www.lamda.nju.edu.cn/caihr/">Hao-Run Cai</a>,
+            <a href="https://www.lamda.nju.edu.cn/lihz/">Heng-Zhuang Li</a>,
+            <a href="https://www.lamda.nju.edu.cn/liusy/">Si-Yang Liu</a>,
+            <a href="https://www.lamda.nju.edu.cn/jiangjp/">Jun-Peng Jiang</a>,
+            <a href="https://www.lamda.nju.edu.cn/yehj/">Han-Jia Ye</a>
+          </div>
+          <div class="paper-venue"><em>arXiv</em>, 2026</div>
+          <div class="paper-links">
+            <a href="https://arxiv.org/abs/2611.30889">arXiv</a>
+          </div>
+          <p class="paper-desc">We introduce TabAct, a framework that conditions frozen tabular foundation models on demonstrations to predict robot actions from current observations.</p>
+        </div>
+      </div>
+
+      <div class="paper highlight">
+        <div class="paper-media">
           <a href="https://jinsuyoo.info/civet/">
-            <img src="images/V2X.png" alt="Overview of CIVET: infrastructure-assisted, label-free 3D perception" loading="lazy">
+            <img src="images/civet_square.jpg" alt="Top-down city map with roadside units at intersections and an ego vehicle" width="400" height="400" loading="lazy">
           </a>
-        </td>
-        <td class="pub-text">
+        </div>
+        <div class="paper-info">
           <a href="https://jinsuyoo.info/civet/"><span class="papertitle">When the City Teaches the Car: Label-Free 3D Perception from Infrastructure</span></a>
-          <br>
-          <strong>Zhen Xu*</strong>,
-          <a href="https://jinsuyoo.info/">Jinsu Yoo*</a>,
-          <a href="https://cristianbautista123.github.io/">Cristian Bautista*</a>,
-          <a href="https://tzmhuang.github.io/">Zanming Huang</a>,
-          <a href="https://tydpan.github.io/">Tai-Yu Pan</a>,
-          <a href="https://zhenzhel.github.io/">Zhenzhen Liu</a>,
-          <a href="https://www.cs.cornell.edu/~katieluo/">Katie Z Luo</a>,
-          <a href="https://campbell.mae.cornell.edu/">Mark Campbell</a>,
-          <a href="https://www.cs.cornell.edu/~bharathh/">Bharath Hariharan</a>,
-          <a href="https://sites.google.com/view/wei-lun-harry-chao/home">Wei-Lun Chao</a>
-          <br>
-          <em>ECCV</em>, 2026 &nbsp;<strong class="award">(Best Poster Award, DriveX @ CVPR 2026)</strong>
-          <br>
-          <a href="https://jinsuyoo.info/civet/">project page</a>
-          <span class="sep">/</span>
-          <a href="https://arxiv.org/abs/2603.16742">arXiv</a>
-          <span class="sep">/</span>
-          <a href="https://github.com/ycdde/CIVET">code</a>
-          <p>CIVET leverages infrastructure-mounted LiDAR to enable label-free 3D perception for autonomous vehicles. * indicates equal contribution.</p>
-        </td>
-      </tr>
-    </tbody></table>
+          <div class="paper-authors">
+            <strong>Zhen Xu*</strong>,
+            <a href="https://jinsuyoo.info/">Jinsu Yoo*</a>,
+            <a href="https://cristianbautista123.github.io/">Cristian Bautista*</a>,
+            <a href="https://tzmhuang.github.io/">Zanming Huang</a>,
+            <a href="https://tydpan.github.io/">Tai-Yu Pan</a>,
+            <a href="https://zhenzhel.github.io/">Zhenzhen Liu</a>,
+            <a href="https://www.cs.cornell.edu/~katieluo/">Katie Z Luo</a>,
+            <a href="https://campbell.mae.cornell.edu/">Mark Campbell</a>,
+            <a href="https://www.cs.cornell.edu/~bharathh/">Bharath Hariharan</a>,
+            <a href="https://sites.google.com/view/wei-lun-harry-chao/home">Wei-Lun Chao</a>
+          </div>
+          <div class="paper-venue"><em>ECCV</em>, 2026 &nbsp;<strong class="award">(Best Poster Award, DriveX @ CVPR 2026)</strong></div>
+          <div class="paper-links">
+            <a href="https://jinsuyoo.info/civet/">project page</a> /
+            <a href="https://arxiv.org/abs/2603.16742">arXiv</a> /
+            <a href="https://github.com/ycdde/CIVET">code</a>
+          </div>
+          <p class="paper-desc">CIVET leverages infrastructure-mounted LiDAR to enable label-free 3D perception for autonomous vehicles. * indicates equal contribution.</p>
+        </div>
+      </div>
 
-    <!-- Footer -->
-    <table class="layout footer"><tbody>
-      <tr>
-        <td>
-          <p>
-            Design and source code from <a href="https://github.com/jonbarron/website">Jon Barron's website</a>.
-            <br>
-            Last updated: Dec 2026.
-          </p>
-        </td>
-      </tr>
-    </tbody></table>
+    </div>
 
-  </td></tr></tbody></table>
+    <footer class="site-footer">
+      <p>
+        Design and source code from <a href="https://github.com/jonbarron/website">Jon Barron's website</a>.
+        <br>
+        Last updated: Dec 2026.
+      </p>
+    </footer>
+
+  </main>
 </body>
 </html>

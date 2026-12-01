@@ -64,76 +64,70 @@
 }
 
 /* Jon Barron-style homepage (https://github.com/jonbarron/website) */
-a { color: #1772d0; text-decoration: none; }
-a:focus, a:hover { color: #f09228; text-decoration: none; }
-body, td, th, tr, p, a, li {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
+:root {
+  --text: #000;
+  --text-muted: #555;
+  --accent: #1772d0;
+  --accent-hover: #f09228;
+  --highlight-bg: #ffffd0;
 }
-body { margin: 0; color: #000; background: #fff; }
-strong { font-family: 'Lato', Verdana, Helvetica, sans-serif; font-size: 14px; }
-h2 {
+* { box-sizing: border-box; }
+body {
   margin: 0;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 22px;
-  font-weight: 400;
-}
-p { margin: 14px 0; }
-.papertitle {
+  color: var(--text);
+  background: #fff;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 14px;
-  font-weight: 700;
 }
-.name {
-  margin: 0 0 14px;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 32px;
-  text-align: center;
-}
-.page {
-  width: 100%;
-  max-width: 800px;
-  margin: 0 auto;
-  border: 0;
-  border-spacing: 0;
-  border-collapse: separate;
-}
-.page > tbody > tr > td { padding: 0; }
-.layout {
-  width: 100%;
-  border: 0;
-  border-spacing: 0;
-  border-collapse: separate;
-  margin: 0 auto;
-}
-.layout td { padding: 20px; vertical-align: middle; }
-.profile-text { padding: 2.5% !important; width: 63%; }
-.profile-photo { padding: 2.5% !important; width: 40%; max-width: 40%; }
-.profile-photo img {
+a { color: var(--accent); text-decoration: none; }
+a:focus, a:hover { color: var(--accent-hover); }
+p { margin: 14px 0; }
+h2 { margin: 0; font-size: 22px; font-weight: 400; }
+
+.page { width: 100%; max-width: 816px; margin: 0 auto; padding: 8px; }
+
+/* Bio */
+.bio { display: flex; align-items: center; }
+.bio-text { width: 63%; padding: 2.5%; }
+.bio-photo { width: 37%; padding: 2.5%; }
+.bio-photo img {
   display: block;
   width: 100%;
-  max-width: 100%;
+  height: auto;
   aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 50%;
 }
-.links { text-align: center; }
-.pub-image { width: 25%; }
-.pub-image img { display: block; width: 100%; height: auto; }
-.pub-text { width: 75%; }
-tr.highlight { background-color: #ffffd0; }
+.name { margin: 0; padding-top: 20px; font-size: 32px; font-weight: 400; text-align: center; }
+.bio-links { text-align: center; color: var(--text-muted); }
+
+.section-header { padding: 16px; }
+.highlight { background-color: var(--highlight-bg); }
+
+/* Papers */
+.papers { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.paper { display: grid; grid-template-columns: 192px minmax(0, 1fr); align-items: center; }
+.paper-media { padding: 16px; }
+.paper-media img { display: block; width: 160px; height: 160px; object-fit: cover; }
+.paper-info { padding: 8px; }
+.papertitle { font-weight: 700; }
+.paper-authors { text-wrap: balance; }
+.paper-authors a, .paper-authors strong { white-space: nowrap; }
+.paper-links { color: var(--text-muted); }
 .award { color: #d40000; }
-.sep { color: #555; }
-.footer td { padding: 0 !important; }
-.footer p { text-align: right; font-size: small; }
+.paper-desc { margin: 14px 0 0; }
+
+.site-footer { margin-top: 18px; padding: 0 16px; text-align: right; font-size: 13px; color: var(--text-muted); }
 
 @media (max-width: 640px) {
-  .profile-text, .profile-photo, .pub-image, .pub-text {
-    display: block;
-    width: auto !important;
-    max-width: none;
-  }
-  .profile-photo img { width: 60%; margin: 0 auto; }
-  .pub-image img { max-width: 320px; margin: 0 auto; }
-  .layout td.pub-image { padding-bottom: 0; }
+  .page { padding: 0; }
+  .bio { flex-direction: column-reverse; }
+  .bio-text { width: 100%; padding: 8px 16px; }
+  .bio-photo { width: 100%; padding: 20px 16px 0; text-align: center; }
+  .bio-photo img { width: 148px; margin: 0 auto; }
+  .name { padding-top: 8px; font-size: 28px; }
+  .paper { grid-template-columns: 124px minmax(0, 1fr); }
+  .paper-media { padding: 12px 8px 12px 12px; }
+  .paper-media img { width: 104px; height: 104px; }
+  .paper-info { padding: 10px 12px 10px 6px; }
 }
