@@ -123,8 +123,6 @@ p { margin: 14px 0; }
 .pub-text { width: 75%; }
 tr.highlight { background-color: #ffffd0; }
 .award { color: red; }
-.news { margin: 10px 0 0; padding-left: 20px; }
-.news li + li { margin-top: 4px; }
 .footer td { padding: 0 !important; }
 .footer p { text-align: right; font-size: small; }
 
