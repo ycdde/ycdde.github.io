@@ -109,7 +109,6 @@ h2 { margin: 0; font-size: 22px; font-weight: 400; }
 .paper { display: grid; grid-template-columns: 192px minmax(0, 1fr); align-items: center; }
 .paper-media { padding: 16px; }
 .paper-media img { display: block; width: 160px; height: 160px; object-fit: cover; }
-.paper-media img.logo { object-fit: contain; }
 .paper-info { padding: 8px; }
 .papertitle { font-weight: 700; }
 .paper-authors { text-wrap: balance; }
